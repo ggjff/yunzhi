@@ -11,14 +11,23 @@
       "developerName": "ggjff",
       "subtitle": "联通云手机网页套壳",
       "localizedDescription": "启动直达云机列表",
-      "iconURL": "https://raw.githubusercontent.com/ggjff/yunzhi/main/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "iconURL": "https://raw.githubusercontent.com/ggjff/yunzhi/main/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png?v=v0.1.2",
       "tintColor": "#E60012",
-      "version": "0.1.0",
-      "buildVersion": "0",
-      "versionDate": "2026-12-20T00:00:00Z",
-      "downloadURL": "https://github.com/ggjff/yunzhi/releases/download/v0.1.0/Yunzhi.ipa",
-      "size": 0,
-      "versions": []
+      "version": "0.1.2",
+      "buildVersion": "2",
+      "versionDate": "2026-12-19T17:25:14Z",
+      "downloadURL": "https://github.com/ggjff/yunzhi/releases/download/v0.1.2/Yunzhi.ipa",
+      "size": 8541,
+      "versions": [
+        {
+          "version": "0.1.2",
+          "buildVersion": "2",
+          "date": "2026-12-19T17:25:14Z",
+          "downloadURL": "https://github.com/ggjff/yunzhi/releases/download/v0.1.2/Yunzhi.ipa",
+          "size": 8541,
+          "localizedDescription": "- 首版：联通云手机网页套壳，启动直达云机列表"
+        }
+      ]
     }
   ]
 }
