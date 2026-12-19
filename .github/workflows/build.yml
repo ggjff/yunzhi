@@ -118,6 +118,11 @@ jobs:
 
           app = source["apps"][0]
           # iconURL 带版本参数，避免 SideStore 按旧 URL 缓存旧图标
+          source["iconURL"] = (
+              f"https://raw.githubusercontent.com/{repo}/main/"
+              f"Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png"
+              f"?v={tag}"
+          )
           app["iconURL"] = (
               f"https://raw.githubusercontent.com/{repo}/main/"
               f"Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png"
