@@ -1,0 +1,24 @@
+{
+  "name": "云智手机",
+  "identifier": "com.ggjff.yunzhi.source",
+  "sourceURL": "https://raw.githubusercontent.com/ggjff/yunzhi/main/apps.json",
+  "iconURL": "https://raw.githubusercontent.com/ggjff/yunzhi/main/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+  "website": "https://github.com/ggjff/yunzhi",
+  "apps": [
+    {
+      "name": "云智手机",
+      "bundleIdentifier": "com.ggjff.yunzhi",
+      "developerName": "ggjff",
+      "subtitle": "联通云手机网页套壳",
+      "localizedDescription": "启动直达云机列表",
+      "iconURL": "https://raw.githubusercontent.com/ggjff/yunzhi/main/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "#E60012",
+      "version": "0.1.0",
+      "buildVersion": "0",
+      "versionDate": "2026-12-20T00:00:00Z",
+      "downloadURL": "https://github.com/ggjff/yunzhi/releases/download/v0.1.0/Yunzhi.ipa",
+      "size": 0,
+      "versions": []
+    }
+  ]
+}
