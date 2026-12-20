@@ -12,6 +12,8 @@ struct ContentView: View {
     var body: some View {
         WebView()
             .ignoresSafeArea()
+            // 隐藏系统状态栏（云机画面里还有一条），顶部下滑可临时唤出
+            .statusBarHidden(true)
     }
 }
 
